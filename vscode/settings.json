@@ -1,0 +1,102 @@
+{
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.autofetch": true,
+  "editor.inlineSuggest.enabled": true,
+  "eslint.alwaysShowStatus": true,
+  "eslint.format.enable": true,
+  "eslint.run": "onSave",
+  "editor.formatOnSave": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.ignoreRebaseWarning": true,
+  "github.copilot.enable": {
+    "*": true,
+    "yaml": false,
+    "plaintext": true,
+    "markdown": true
+  },
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "editor.fontFamily": "'Fira Code', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[sass]": {
+    "editor.defaultFormatter": "syler.sass-indented"
+  },
+  "files.watcherExclude": {
+    "**/.bloop": true,
+    "**/.metals": true,
+    "**/.ammonite": true
+  },
+  "surround.with.ttag": {
+    "label": "ttag",
+    "description": "t`...`",
+    "disabled": false,
+    "snippet": "t`${TM_SELECTED_TEXT/['\"](.*?)['\"]/$1/g}`$0"
+  },
+  "surround.with.templateLiteral": {
+    "label": "Template Literal",
+    "description": "`...` (Also replaces single and double quotes with backtick)",
+    "disabled": false,
+    "snippet": "`${TM_SELECTED_TEXT/['\"](.*?)['\"]/$1/g}`$0"
+  },
+  "surround.with.functionWrapper": {
+    "label": "Function Wrapper with State",
+    "description": "Wrap JSX with a function pattern and spread state.getReferenceProps()",
+    "disabled": false,
+    "snippet": "{state => (\n  ${TM_SELECTED_TEXT/^(<\\s*\\w+)(.*?>)/$1 {...state.getReferenceProps()}$2/}\n)}"
+  },
+  "database-client.showFilter": true,
+  "playwright.reuseBrowser": true,
+  "yaml.schemas": {
+    "file:///Users/isolonenko/.vscode/extensions/atlassian.atlascode-3.8.5/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
+  },
+  "atlascode.bitbucket.enabled": true,
+  "editor.stickyScroll.enabled": true,
+  "cSpell.userWords": ["accum", "Netsuite", "tanstack"],
+  "playwright.showTrace": false,
+  "terminal.integrated.env.osx": {},
+  "workbench.startupEditor": "none",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint"
+  },
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "settingsSync.ignoredSettings": ["-metals.javaHome"],
+  "nxConsole.showNodeVersionOnStartup": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "gitlens.ai.experimental.provider": "openai",
+  "gitlens.ai.experimental.openai.model": "gpt-4-1106-preview",
+  "git.path": "",
+  "terminal.integrated.automationProfile.osx": {},
+  "github.copilot.editor.enableAutoCompletions": true,
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "githubPullRequests.createOnPublishBranch": "never",
+  "explorer.confirmDragAndDrop": false,
+  "githubPullRequests.pullBranch": "never",
+  "files.autoSave": "onFocusChange",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "workbench.editor.empty.hint": "hidden",
+  "editor.minimap.showSlider": "always",
+  "docker.extension.enableComposeLanguageServer": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "workbench.iconTheme": "catppuccin-mocha",
+  "editor.semanticHighlighting.enabled": true,
+  "terminal.integrated.minimumContrastRatio": 1,
+  "window.titleBarStyle": "custom",
+  "workbench.colorTheme": "Catppuccin Mocha"
+}

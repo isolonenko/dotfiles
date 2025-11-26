@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor backup files
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Neovim
+nvim/.netrwhist
+nvim/plugin/packer_compiled.lua
+
+# Logs
+*.log
+
+# Backup files
+*.backup.*
+
+# Personal/sensitive files
+*_local
+*_private
+.env
+.env.local
